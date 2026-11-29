@@ -1,0 +1,11 @@
+{
+ "ghi_chu": "F0 trung vi (Hz) tung ma giong, do tu clip that cua bai (do_cao_do.py)",
+ "hz": {
+  "F": 192,
+  "F2": 209
+ },
+ "voices": {
+  "F": "en-GB-SoniaNeural",
+  "F2": "en-GB-LibbyNeural"
+ }
+}

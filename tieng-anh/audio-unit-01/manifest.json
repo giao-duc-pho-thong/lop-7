@@ -1,0 +1,760 @@
+{
+  "voc-belong-to": {
+    "file": "voc-belong-to.mp3",
+    "kieu": "don",
+    "text": "belong to",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "dbf5fc8c42af9a94"
+  },
+  "voc-benefit": {
+    "file": "voc-benefit.mp3",
+    "kieu": "don",
+    "text": "benefit",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "8d0d0a57d9cc1f5a"
+  },
+  "voc-bug": {
+    "file": "voc-bug.mp3",
+    "kieu": "don",
+    "text": "bug",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "c43e69fa9f475384"
+  },
+  "voc-cardboard": {
+    "file": "voc-cardboard.mp3",
+    "kieu": "don",
+    "text": "cardboard",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "4bb1e287a90f187d"
+  },
+  "voc-dollhouse": {
+    "file": "voc-dollhouse.mp3",
+    "kieu": "don",
+    "text": "dollhouse",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "48e7722925a04f67"
+  },
+  "voc-gardening": {
+    "file": "voc-gardening.mp3",
+    "kieu": "don",
+    "text": "gardening",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "c7e3ae48ef567ad9"
+  },
+  "voc-glue": {
+    "file": "voc-glue.mp3",
+    "kieu": "don",
+    "text": "glue",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "8fa1f294a07ffd4c"
+  },
+  "voc-horse-riding": {
+    "file": "voc-horse-riding.mp3",
+    "kieu": "don",
+    "text": "horse riding",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9a5c0d7163d80605"
+  },
+  "voc-insect": {
+    "file": "voc-insect.mp3",
+    "kieu": "don",
+    "text": "insect",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9fcafc4b7e340fd3"
+  },
+  "voc-jogging": {
+    "file": "voc-jogging.mp3",
+    "kieu": "don",
+    "text": "jogging",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "5b4b0f8dcf268194"
+  },
+  "voc-making-models": {
+    "file": "voc-making-models.mp3",
+    "kieu": "don",
+    "text": "making models",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "c54d99362e0a4ea5"
+  },
+  "voc-maturity": {
+    "file": "voc-maturity.mp3",
+    "kieu": "don",
+    "text": "maturity",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "be7afd911fcdfc68"
+  },
+  "voc-patient": {
+    "file": "voc-patient.mp3",
+    "kieu": "don",
+    "text": "patient",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "2424fb1475693b81"
+  },
+  "voc-popular": {
+    "file": "voc-popular.mp3",
+    "kieu": "don",
+    "text": "popular",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "84bdbb23fcbf98c9"
+  },
+  "voc-responsibility": {
+    "file": "voc-responsibility.mp3",
+    "kieu": "don",
+    "text": "responsibility",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "f944988c2ff0ddaa"
+  },
+  "voc-set": {
+    "file": "voc-set.mp3",
+    "kieu": "don",
+    "text": "set",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "37dfd551957f4641"
+  },
+  "voc-stress": {
+    "file": "voc-stress.mp3",
+    "kieu": "don",
+    "text": "stress",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "a088b2c19b902aab"
+  },
+  "voc-take-on": {
+    "file": "voc-take-on.mp3",
+    "kieu": "don",
+    "text": "take on",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "496b8fd2ed90fe19"
+  },
+  "voc-unusual": {
+    "file": "voc-unusual.mp3",
+    "kieu": "don",
+    "text": "unusual",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "b9d6ee89068e3fcd"
+  },
+  "voc-valuable": {
+    "file": "voc-valuable.mp3",
+    "kieu": "don",
+    "text": "valuable",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "fb16501a11203d3b"
+  },
+  "voc-yoga": {
+    "file": "voc-yoga.mp3",
+    "kieu": "don",
+    "text": "yoga",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "4697ed322e84b0cb"
+  },
+  "thing-building-dollhouses": {
+    "file": "thing-building-dollhouses.mp3",
+    "kieu": "don",
+    "text": "building dollhouses",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "808bc4ba3c36fe28"
+  },
+  "thing-riding-a-horse": {
+    "file": "thing-riding-a-horse.mp3",
+    "kieu": "don",
+    "text": "riding a horse",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "998f6f1934719813"
+  },
+  "thing-collecting-teddy-bears": {
+    "file": "thing-collecting-teddy-bears.mp3",
+    "kieu": "don",
+    "text": "collecting teddy bears",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "817388f86dd2b14c"
+  },
+  "thing-collecting-coins": {
+    "file": "thing-collecting-coins.mp3",
+    "kieu": "don",
+    "text": "collecting coins",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "24e57631b371ebce"
+  },
+  "act-cycling": {
+    "file": "act-cycling.mp3",
+    "kieu": "don",
+    "text": "cycling",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "a36437914f3f23dc"
+  },
+  "act-shopping": {
+    "file": "act-shopping.mp3",
+    "kieu": "don",
+    "text": "shopping",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "8cf48c52d641f77a"
+  },
+  "act-exercise": {
+    "file": "act-exercise.mp3",
+    "kieu": "don",
+    "text": "exercise",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "0f31e9ddb9004809"
+  },
+  "act-homework": {
+    "file": "act-homework.mp3",
+    "kieu": "don",
+    "text": "homework",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "373c215dbb66ed7d"
+  },
+  "act-stamps": {
+    "file": "act-stamps.mp3",
+    "kieu": "don",
+    "text": "stamps",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "7b080ffaee3a26ff"
+  },
+  "act-postcards": {
+    "file": "act-postcards.mp3",
+    "kieu": "don",
+    "text": "postcards",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "26adb8510fc45e8f"
+  },
+  "act-the-guitar": {
+    "file": "act-the-guitar.mp3",
+    "kieu": "don",
+    "text": "the guitar",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "ee191a2ec5ab6b23"
+  },
+  "thing-football": {
+    "file": "thing-football.mp3",
+    "kieu": "don",
+    "text": "football",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9340b12c52b64d59"
+  },
+  "pr-amazing": {
+    "file": "pr-amazing.mp3",
+    "kieu": "don",
+    "text": "amazing",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "c042122050ae942a"
+  },
+  "pr-collect": {
+    "file": "pr-collect.mp3",
+    "kieu": "don",
+    "text": "collect",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "47d3f16ee42f4fc9"
+  },
+  "pr-column": {
+    "file": "pr-column.mp3",
+    "kieu": "don",
+    "text": "column",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "3fe87a43ce2f8280"
+  },
+  "pr-learn": {
+    "file": "pr-learn.mp3",
+    "kieu": "don",
+    "text": "learn",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "b84bb43e38890377"
+  },
+  "pr-surf": {
+    "file": "pr-surf.mp3",
+    "kieu": "don",
+    "text": "surf",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "202e718e029abaa0"
+  },
+  "pr-work": {
+    "file": "pr-work.mp3",
+    "kieu": "don",
+    "text": "work",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "24630c1df0f5936c"
+  },
+  "pr-thirteen": {
+    "file": "pr-thirteen.mp3",
+    "kieu": "don",
+    "text": "thirteen",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "001bdb4de89f9cf3"
+  },
+  "pr-teacher": {
+    "file": "pr-teacher.mp3",
+    "kieu": "don",
+    "text": "teacher",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "ab58a082f4c8056c"
+  },
+  "pr-doctor": {
+    "file": "pr-doctor.mp3",
+    "kieu": "don",
+    "text": "doctor",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "90ee0e2e613d61bb"
+  },
+  "pr-camera": {
+    "file": "pr-camera.mp3",
+    "kieu": "don",
+    "text": "camera",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "5b971d0595f43ed1"
+  },
+  "pr-person": {
+    "file": "pr-person.mp3",
+    "kieu": "don",
+    "text": "person",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "06be08acb63d3f70"
+  },
+  "pr-girl": {
+    "file": "pr-girl.mp3",
+    "kieu": "don",
+    "text": "girl",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "cdd262b778199666"
+  },
+  "pr-sofa": {
+    "file": "pr-sofa.mp3",
+    "kieu": "don",
+    "text": "sofa",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "647ba513a8c4b198"
+  },
+  "pr-first": {
+    "file": "pr-first.mp3",
+    "kieu": "don",
+    "text": "first",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "406b99f585141f00"
+  },
+  "pr-fish": {
+    "file": "pr-fish.mp3",
+    "kieu": "don",
+    "text": "fish",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "4cf03d57c8d5d7c3"
+  },
+  "pr-world": {
+    "file": "pr-world.mp3",
+    "kieu": "don",
+    "text": "world",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "af1d9abbfddbd743"
+  },
+  "prs-1": {
+    "file": "prs-1.mp3",
+    "kieu": "don",
+    "text": "My hobby is collecting dolls.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "4cdab6ce27c9468b"
+  },
+  "prs-2": {
+    "file": "prs-2.mp3",
+    "kieu": "don",
+    "text": "I go jogging every Thursday.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "7deaef7b0ba10c80"
+  },
+  "prs-3": {
+    "file": "prs-3.mp3",
+    "kieu": "don",
+    "text": "My cousin likes getting up early.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "0d353b94e74ec889"
+  },
+  "prs-4": {
+    "file": "prs-4.mp3",
+    "kieu": "don",
+    "text": "My best friend has thirty pens.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "4fb3bc4dd17faf03"
+  },
+  "prs-5": {
+    "file": "prs-5.mp3",
+    "kieu": "ten",
+    "text": "Nam enjoys playing the violin.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "ten_viet": [
+      {
+        "tu": "Nam",
+        "doc": "Nam",
+        "voice": "vi-VN-HoaiMyNeural"
+      }
+    ],
+    "bam": "33b600c90ce242d7"
+  },
+  "gs-01": {
+    "file": "gs-01.mp3",
+    "kieu": "ten",
+    "text": "Your house is very nice, Trang.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "ten_viet": [
+      {
+        "tu": "Trang",
+        "doc": "Trang",
+        "voice": "vi-VN-HoaiMyNeural"
+      }
+    ],
+    "bam": "dac735e00f4898d2"
+  },
+  "gs-02": {
+    "file": "gs-02.mp3",
+    "kieu": "don",
+    "text": "Thanks! Let's go upstairs. I'll show you my room.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "02b16987d9616ed3"
+  },
+  "gs-03": {
+    "file": "gs-03.mp3",
+    "kieu": "don",
+    "text": "I love your dollhouse. It's amazing. Did you make it yourself?",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "20007277c08dc9cb"
+  },
+  "gs-04": {
+    "file": "gs-04.mp3",
+    "kieu": "don",
+    "text": "Yes. I like building dollhouses very much.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "14042d2ee147575e"
+  },
+  "gs-05": {
+    "file": "gs-05.mp3",
+    "kieu": "don",
+    "text": "Really? Is it hard to build one?",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "41b80dfaefd7c943"
+  },
+  "gs-06": {
+    "file": "gs-06.mp3",
+    "kieu": "don",
+    "text": "Not really. All you need is some cardboard and glue. Then just use a bit of creativity. What do you do in your free time?",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "12c33e436d0063e0"
+  },
+  "gs-07": {
+    "file": "gs-07.mp3",
+    "kieu": "don",
+    "text": "I like horse riding.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "4407258eafb113d1"
+  },
+  "gs-08": {
+    "file": "gs-08.mp3",
+    "kieu": "don",
+    "text": "That's rather unusual. Not many people do that.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "652b98dea49c4205"
+  },
+  "gs-09": {
+    "file": "gs-09.mp3",
+    "kieu": "ten",
+    "text": "Actually, it's more common than you think. There are some horse riding clubs in Ha Noi now. I go to the Riders' Club every Sunday.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "ten_viet": [
+      {
+        "tu": "Ha Noi",
+        "doc": "Hà Nội",
+        "voice": "vi-VN-HoaiMyNeural"
+      }
+    ],
+    "bam": "fbc0322d500315a4"
+  },
+  "gs-10": {
+    "file": "gs-10.mp3",
+    "kieu": "don",
+    "text": "I'd love to go to your club this Sunday. I want to learn how to ride.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9a6fd6d8950dc5c2"
+  },
+  "gs-11": {
+    "file": "gs-11.mp3",
+    "kieu": "don",
+    "text": "Sure. My lesson starts at eight a.m.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "6d492dd10004ee04"
+  },
+  "gr-01": {
+    "file": "gr-01.mp3",
+    "kieu": "don",
+    "text": "Common verbs of liking and disliking are like, love, enjoy, and hate (not like). We often use the –ing form after these verbs.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "0192fce182a279e0"
+  },
+  "gr-02": {
+    "file": "gr-02.mp3",
+    "kieu": "don",
+    "text": "I like gardening.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "63fd401b8744a0fc"
+  },
+  "gr-03": {
+    "file": "gr-03.mp3",
+    "kieu": "don",
+    "text": "She hates watching TV.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "2126817b2a1798a6"
+  },
+  "gr-04": {
+    "file": "gr-04.mp3",
+    "kieu": "don",
+    "text": "We use the present simple for:",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "55707af57cfe7c07"
+  },
+  "gr-05": {
+    "file": "gr-05.mp3",
+    "kieu": "don",
+    "text": "something that is a general truth.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9d0b621e3b88b481"
+  },
+  "gr-06": {
+    "file": "gr-06.mp3",
+    "kieu": "don",
+    "text": "The sun rises every morning.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "fe73986e0fa2342d"
+  },
+  "gr-07": {
+    "file": "gr-07.mp3",
+    "kieu": "don",
+    "text": "something that happens regularly in the present.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "f1796e351ebeb12a"
+  },
+  "gr-08": {
+    "file": "gr-08.mp3",
+    "kieu": "don",
+    "text": "She goes swimming three times a week.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "b28a530a01f5d36c"
+  },
+  "gr-09": {
+    "file": "gr-09.mp3",
+    "kieu": "don",
+    "text": "timetables or programmes.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "9e618bbeceff57b1"
+  },
+  "gr-10": {
+    "file": "gr-10.mp3",
+    "kieu": "don",
+    "text": "The cooking lesson starts at nine a.m.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "8df8bedad7f913c9"
+  },
+  "com-01": {
+    "file": "com-01.mp3",
+    "kieu": "don",
+    "text": "Do you like reading books?",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "fd8007c142ac10a3"
+  },
+  "com-02": {
+    "file": "com-02.mp3",
+    "kieu": "don",
+    "text": "Yes, very much, especially books about science.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "7617db71f8c93882"
+  },
+  "com-03": {
+    "file": "com-03.mp3",
+    "kieu": "don",
+    "text": "What about painting? Do you like it?",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "667e7accb13b1f2a"
+  },
+  "com-04": {
+    "file": "com-04.mp3",
+    "kieu": "don",
+    "text": "No, I don't. I'm not interested in art.",
+    "voice": "en-GB-LibbyNeural",
+    "rate": "+0%",
+    "bam": "ec48efc1014344c9"
+  },
+  "com-05": {
+    "file": "com-05.mp3",
+    "kieu": "ten",
+    "text": "I have one hour of free time a day, but my friend Lan has only about thirty minutes. I like listening to music every day, and Lan likes it too. I don't like exercising, but Lan does.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "ten_viet": [
+      {
+        "tu": "Lan",
+        "doc": "Lan",
+        "voice": "vi-VN-HoaiMyNeural"
+      },
+      {
+        "tu": "Lan",
+        "doc": "Lan",
+        "voice": "vi-VN-HoaiMyNeural"
+      },
+      {
+        "tu": "Lan",
+        "doc": "Lan",
+        "voice": "vi-VN-HoaiMyNeural"
+      }
+    ],
+    "bam": "de6839878e191e6f"
+  },
+  "read-01": {
+    "file": "read-01.mp3",
+    "kieu": "don",
+    "text": "People divide hobbies into four big groups: doing things, making things, collecting things, and learning things. Gardening belongs to the most popular group – doing things.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "5e184da93c26cf93"
+  },
+  "read-02": {
+    "file": "read-02.mp3",
+    "kieu": "don",
+    "text": "Gardening is one of the oldest outdoor activities. It has something for everyone, even for children. Gardening teaches children about flowers, fruits, and vegetables. They can also learn about insects and bugs. When gardening, children learn to be patient and take on responsibility. They learn to wait for the plants to grow to maturity. And if they don't water their plants, their plants will die. This teaches them valuable lessons about responsibility.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "ef366173de94e389"
+  },
+  "read-03": {
+    "file": "read-03.mp3",
+    "kieu": "don",
+    "text": "Gardening is also good because everyone in the family can join in and do something together. My mum and I love gardening. We usually spend an hour a day in our garden. It really makes us happy, and we love spending time together.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "bam": "129ebf687d2159ab"
+  },
+  "sp-01": {
+    "file": "sp-01.mp3",
+    "kieu": "ten",
+    "text": "My friend Mi's favourite hobby is collecting stamps. It helps her be more patient.",
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "ten_viet": [
+      {
+        "tu": "Mi's",
+        "doc": "Mi",
+        "voice": "vi-VN-HoaiMyNeural",
+        "giu_duoi": "'s"
+      }
+    ],
+    "bam": "249d7a986b93bfaa"
+  },
+  "ten-trang": {
+    "file": "ten-trang.mp3",
+    "kieu": "don",
+    "text": "Trang",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "bam": "0978f57ad4c03d9a"
+  },
+  "ten-mi": {
+    "file": "ten-mi.mp3",
+    "kieu": "don",
+    "text": "Mi",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "bam": "791ca9d9872c8e64"
+  },
+  "ten-lan": {
+    "file": "ten-lan.mp3",
+    "kieu": "don",
+    "text": "Lan",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "bam": "109f2ad59d254ecd"
+  },
+  "ten-nam": {
+    "file": "ten-nam.mp3",
+    "kieu": "don",
+    "text": "Nam",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "bam": "f4be55c18d730e8e"
+  },
+  "ten-ha-noi": {
+    "file": "ten-ha-noi.mp3",
+    "kieu": "don",
+    "text": "Hà Nội",
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "+0%",
+    "bam": "dd02b2a5490ec7ca"
+  }
+}
