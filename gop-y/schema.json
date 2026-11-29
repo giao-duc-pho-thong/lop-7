@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://giao-guc-pho-thong.github.io/bai-giang-lop-6/gop-y/schema.json",
+  "$id": "https://giao-duc-pho-thong.github.io/bai-giang-lop-6/gop-y/schema.json",
   "title": "Góp ý (feedback) — Trợ lý học tập lớp 6",
   "description": "Một bản ghi góp ý do gop-y/gop-y.js tạo ra. Khoá tiếng Anh (snake_case, ổn định cho DB/API/AI); giá trị liệt kê cố định; chữ tự do bằng tiếng Việt. File xuất từ trình duyệt có dạng { export_version, exported_at, device_id, items: [Feedback…] }; API nhận { schema_version, items: [Feedback không có trường sync] }.",
   "type": "object",

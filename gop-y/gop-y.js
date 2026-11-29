@@ -20,7 +20,7 @@
   // API nhận góp ý (dự án riêng, Wasmer). Chỉ bật trên trang web thật; mở trên máy (file://) vẫn chỉ lưu localStorage
   // để góp ý thử không lẫn vào CSDL. Ghi đè được bằng window.GOP_Y_CAU_HINH = { endpoint: … } (null = tắt gửi).
   var API = 'https://gdpt-api.wasmer.app/v1/feedback';
-  var TREN_WEB = location.protocol === 'https:' && location.hostname === 'giao-guc-pho-thong.github.io';
+  var TREN_WEB = location.protocol === 'https:' && location.hostname === 'giao-duc-pho-thong.github.io';
   var CH = Object.assign({ endpoint: TREN_WEB ? API : null, headers: {}, toiDa: 500 }, window.GOP_Y_CAU_HINH || {});
   var NAP = document.getElementById('gop-y-nap');
   var META = NAP ? NAP.dataset : {};

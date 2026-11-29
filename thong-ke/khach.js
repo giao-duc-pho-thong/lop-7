@@ -24,7 +24,7 @@
   // của Fingerprint → Settings → API keys → Allowed domains).
   var KHOA = 'fnbxtPyvWVkl68c2qsca';
   var CDN = 'https://fpjscdn.net/v4/';
-  var TREN_WEB = location.protocol === 'https:' && location.hostname === 'giao-guc-pho-thong.github.io';
+  var TREN_WEB = location.protocol === 'https:' && location.hostname === 'giao-duc-pho-thong.github.io';
   var CH = Object.assign({ bat: TREN_WEB, khoa: KHOA, cdn: CDN }, window.THONG_KE_CAU_HINH || {});
   var KHOA_LUU = 'thongke.v1.khach';
   var NAP = document.getElementById('thong-ke-nap');

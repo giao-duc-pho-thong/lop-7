@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://giao-guc-pho-thong.github.io/lop-7/sitemap.xml
+Sitemap: https://giao-duc-pho-thong.github.io/lop-7/sitemap.xml
